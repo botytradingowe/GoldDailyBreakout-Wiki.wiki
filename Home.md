@@ -1,13 +1,17 @@
-# 🏆 Gold Daily Breakout VIP - Documentation
+# 🏆 Gold Daily Breakout VIP
+Welcome to the official documentation for the **Gold Daily Breakout EA**. This automated trading system is designed for XAUUSD (Gold) on the MT5 platform.
 
-Welcome to the official documentation for the **Gold Daily Breakout** Expert Advisor. This Wiki contains everything you need to set up, understand, and optimize your trading bot.
+### 📊 Performance Summary
+* **Profit Factor:** 3.15
+* **Recovery Factor:** 14.13
+* **Max Drawdown:** 5.10%
+* **Strategy:** Daily Range Breakout (D1)
 
-## 📌 Quick Navigation
-* **[Installation Guide]** - How to set up the bot in MT5.
-* **[Parameter Definitions]** - Detailed description of all inputs.
-* **[Strategy Logic]** - How the breakout algorithm works.
-* **[Performance & Backtests]** - Historical results and expectations.
+### 🚀 Quick Start
+1. Read the **[[Installation-Guide]]**.
+2. Understand the **[[Risk-Management]]** settings.
+3. Apply the **[[Recommended-Settings]]**.
 
 ---
-### 📬 Support
-If you have questions not covered here, contact us at: **botytradingowe@gmail.com**
+**Support:** botytradingowe@gmail.com
+**Broker Partner (Prop Firm):** [BlueGuardian](https://blueguardian.com/?afmc=1ruw)
