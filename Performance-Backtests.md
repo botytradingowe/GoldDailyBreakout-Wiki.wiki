@@ -14,7 +14,7 @@ Our strategy has been rigorously tested on historical data for **XAUUSD (Gold)**
 ---
 
 ### 📊 Equity Curve & Statistics
-*Insert your clearest screenshot here (The one labeled "222") by dragging and dropping it.*
+2024-02-01 - 2026-02-01
 <img width="1903" height="756" alt="blue_setup202402_202602balance" src="https://github.com/user-attachments/assets/a13c4a8f-1b8a-458c-ae43-2bc3b2fd57eb" />
 
 > **Analysis:** The equity curve shows steady growth with very limited periods of stagnation. The high **Profit Factor (3.53)** indicates that for every $1 lost, the strategy earned over $3.50.
