@@ -14,7 +14,7 @@ After purchasing the EA on **Gumroad**, you will receive a unique License Key.
 * Open the EA settings (Inputs tab).
 * Locate the **License Key** field at the top.
 * Paste your key there. Without a valid key, the EA will not execute trades.
-<img width="625" height="406" alt="tools_options" src="https://github.com/user-attachments/assets/f06453b3-97f0-49b1-b894-039058dc74bd" />
+
 
 ### 3. Platform Configuration (Critical Step)
 To allow the EA to verify your license and trade automatically, you must configure the MT5 Options:
@@ -25,6 +25,8 @@ To allow the EA to verify your license and trade automatically, you must configu
 4. Enable **"Allow WebRequest for listed URL"**.
 5. Click the **"+"** icon and add the following URL exactly as shown:
    `https://api.gumroad.com`
+
+<img width="625" height="406" alt="tools_options" src="https://github.com/user-attachments/assets/f06453b3-97f0-49b1-b894-039058dc74bd" />
 
 > **Note:** This connection is required only for license verification.
 
