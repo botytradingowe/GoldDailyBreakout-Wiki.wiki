@@ -1,11 +1,14 @@
-### 📖 Nawigacja
+### 📖 Documentation
 * [[Home]]
-* [[Installation Guide]]
-* [[Parameter Definitions]]
-* [[Strategy Logic]]
+* [[Installation-Guide]]
+* [[Risk-Management]]
+* [[Breakout-Parameters]]
+* [[Time-and-Filters]]
+* [[Prop-Firm-Settings]]
 
-### 📈 Wyniki
-* [[Performance & Backtests]]
+### 📈 Strategy Info
+* [[Recommended-Settings]]
+* [[Performance-Backtests]]
 
 ---
 [Strona Projektu](https://github.com/botytradingowe/GoldDailyBreakout-Wiki)
